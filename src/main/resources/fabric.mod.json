@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "armorcolor",
+  "version": "${version}",
+  "name": "ArmorColor",
+  "description": "Цветная подсветка незеритовой брони с Починкой и Шипами.",
+  "authors": ["fanto4ka228"],
+  "icon": "assets/armorcolor/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.fanto4ka228.armorcolor.ArmorColorClient"] },
+  "mixins": ["armorcolor.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

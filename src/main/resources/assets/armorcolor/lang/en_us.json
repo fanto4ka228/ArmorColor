@@ -1,0 +1,14 @@
+{
+  "category.armorcolor": "ArmorColor",
+  "key.armorcolor.open": "Open ArmorColor menu",
+  "screen.armorcolor.title": "ArmorColor",
+  "screen.armorcolor.mending": "Mending",
+  "screen.armorcolor.thorns": "Thorns",
+  "screen.armorcolor.highlight": "Color: %s",
+  "screen.armorcolor.choose": "Pick a color",
+  "screen.armorcolor.only_self": "Only my armor: %s",
+  "screen.armorcolor.priority": "If both: %s",
+  "screen.armorcolor.priority.thorns": "thorns color",
+  "screen.armorcolor.priority.mending": "mending color",
+  "screen.armorcolor.priority.mix": "mix"
+}

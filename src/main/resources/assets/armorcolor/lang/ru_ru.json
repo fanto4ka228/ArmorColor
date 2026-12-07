@@ -1,0 +1,14 @@
+{
+  "category.armorcolor": "ArmorColor",
+  "key.armorcolor.open": "Открыть меню ArmorColor",
+  "screen.armorcolor.title": "ArmorColor",
+  "screen.armorcolor.mending": "Починка",
+  "screen.armorcolor.thorns": "Шипы",
+  "screen.armorcolor.highlight": "Показ цвета: %s",
+  "screen.armorcolor.choose": "Выбери цвет",
+  "screen.armorcolor.only_self": "Только моя броня: %s",
+  "screen.armorcolor.priority": "Если оба чара: %s",
+  "screen.armorcolor.priority.thorns": "цвет шипов",
+  "screen.armorcolor.priority.mending": "цвет починки",
+  "screen.armorcolor.priority.mix": "смешать"
+}
